@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRO BODY GYM</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Orbitron',sans-serif;
+  background: radial-gradient(circle at top,#0a0f2c,#000);
+  color:white;
+  overflow-x:hidden;
+}
+header{
+  position:sticky;top:0;
+  backdrop-filter:blur(10px);
+  background:rgba(0,0,0,0.5);
+  display:flex;justify-content:space-between;
+  padding:20px;
+}
+header h1{
+  color:#FFD700;
+  text-shadow:0 0 20px #FFD700;
+}
+nav a{
+  margin:0 15px;
+  color:white;text-decoration:none;
+}
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.9)),url('/mnt/data/ceadbeff-3626-418e-899e-3e77e5648347.png');
+  background-size:cover;
+}
+.hero h2{
+  font-size:60px;
+  color:#FFD700;
+  text-shadow:0 0 30px #FFD700;
+}
+.stars{margin-top:10px;color:gold}
+.btn{
+  margin-top:20px;
+  padding:15px 40px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(45deg,#FFD700,#7b2cff);
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 0 20px #FFD700;
+}
+.section{padding:80px 20px;text-align:center}
+.cards{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:20px;
+}
+.card{
+  backdrop-filter:blur(10px);
+  background:rgba(255,255,255,0.05);
+  border-radius:20px;
+  padding:30px;
+  width:250px;
+  border:1px solid rgba(255,255,255,0.1);
+  transition:0.3s;
+}
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px #7b2cff;
+}
+.highlight{
+  border:2px solid #FFD700;
+}
+.gallery img{
+  width:300px;border-radius:20px;margin:10px;
+}
+.footer{
+  text-align:center;padding:30px;background:#000;
+}
+.whatsapp{
+  position:fixed;bottom:20px;right:20px;
+  background:#25D366;color:white;
+  padding:15px;border-radius:50%;
+  font-size:20px;
+}
+.logo{
+  width: 350px;   /* smaller */
+  max-width: 40%; /* responsive */
+  margin-bottom: 10px;
+  
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>PRO BODY GYM</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#plans">Plans</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<img src="logo.png" class="logo">
+
+<h2>PRO BODY GYM</h2>
+<div class="stars">⭐⭐⭐⭐⭐</div>
+<p>Transform Your Body. Build Your Power.</p>
+<button class="btn">Join Now</button>
+</section>
+
+<section id="plans" class="section">
+<h2>Membership Plans</h2>
+<div class="cards">
+<div class="card"><h3>1 Month</h3><p>₹1500</p></div>
+<div class="card"><h3>3 Months</h3><p>₹4500</p></div>
+<div class="card highlight"><h3>6 Months</h3><p>₹5000</p><p>Most Popular</p></div>
+<div class="card highlight"><h3>12 Months</h3><p>₹9000</p><p>Best Value</p></div>
+</div>
+</section>
+
+<section id="about" class="section">
+<h2>About</h2>
+<p>Owned by Rakesh Mali. Our gym offers modern equipment, expert trainers, and a motivating environment to help you achieve your fitness goals.</p>
+</section>
+
+<section class="section gallery">
+<h2>Gallery</h2>
+<img src="0e9784d5-ba91-48aa-b43b-9ea2892071de.png">
+<img src="ceadbeff-3626-418e-899e-3e77e5648347.png">
+</section>
+
+<section class="section">
+<h2>Features</h2>
+<p>Advanced Equipment | Cardio Zone | Strength Training | Clean Space | Friendly Trainers</p>
+</section>
+
+<section class="section">
+<h2>Testimonials</h2>
+<p>⭐⭐⭐⭐⭐ "Best gym in Nandurbar!"</p>
+<p>⭐⭐⭐⭐⭐ "Amazing environment and trainers!"</p>
+</section>
+
+<section id="contact" class="section">
+<h2>Contact</h2>
+<p>Ganpati Mandir Front Building, Nandurbar 425412</p>
+<p>Phone: +91 XXXXX XXXXX</p>
+</section>
+
+<div class="footer">
+<p>© 2026 PRO BODY GYM</p>
+</div>
+
+<a href="#" class="whatsapp">💬</a>
+
+</body>
+</html>
