@@ -9,14 +9,14 @@
 *{margin:0;padding:0;box-sizing:border-box}
 body{
   font-family:'Orbitron',sans-serif;
-  background: radial-gradient(circle at top,#0a0f2c,#000);
+  background: radial-gradient(circle at top,#0a0f2c,#000000);
   color:white;
   overflow-x:hidden;
 }
 header{
   position:sticky;top:0;
   backdrop-filter:blur(10px);
-  background:rgba(0,0,0,0.5);
+  background:rgba(0, 0, 0, 0.5);
   display:flex;justify-content:space-between;
   padding:20px;
 }
@@ -25,8 +25,20 @@ header h1{
   text-shadow:0 0 20px #FFD700;
 }
 nav a{
-  margin:0 15px;
-  color:white;text-decoration:none;
+  margin: 0 8px;
+  padding: 8px 20px;
+  border-radius: 50px; /* capsule shape */
+  text-decoration: none;
+  color: rgb(234, 234, 234);
+  background: rgba(202, 148, 148, 0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+nav a:hover{
+  background: linear-gradient(45deg,#18023d,#7b2cff);
+  color: rgb(56, 252, 13);
+  box-shadow: 0 0 15px #4a4526;
 }
 .hero{
   height:100vh;
